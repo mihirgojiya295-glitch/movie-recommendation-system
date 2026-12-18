@@ -1,0 +1,16 @@
+{
+  "matrix_factorization": {
+    "rmse": 0.728,
+    "mae": 0.567
+  },
+  "popularity_baseline": {
+    "rmse": 1.242,
+    "mae": 1.043
+  },
+  "ranking": {
+    "precision@10": 0.091,
+    "recall@10": 0.246,
+    "ndcg@10": 0.171,
+    "users_evaluated": 296
+  }
+}
